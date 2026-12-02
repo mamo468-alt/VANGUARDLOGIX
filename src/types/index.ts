@@ -1,4 +1,4 @@
-export type NavSection = 'inici' | 'serveis' | 'tarifes' | 'quisom' | 'contacte';
+export type NavSection = 'inici' | 'serveis' | 'tarifes' | 'seguiment' | 'quisom' | 'contacte';
 
 export interface RoadRateItem {
   id: string;

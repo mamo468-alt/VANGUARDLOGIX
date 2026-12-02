@@ -7,24 +7,20 @@
 
   body {
     font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
-    background-color: #070708;
+    background-color: #09090b;
     color: #ffffff;
   }
 }
 
-/* Gold text gradient and accents */
-.text-gold-gradient {
-  background: linear-gradient(135deg, #FFF0A8 0%, #E5C158 50%, #C59B27 100%);
+/* Brushed steel & silver gradient accents */
+.text-steel-gradient {
+  background: linear-gradient(135deg, #ffffff 0%, #d4d4d8 50%, #71717a 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
-.bg-gold-gradient {
-  background: linear-gradient(135deg, #FBE892 0%, #E5C158 50%, #C59B27 100%);
-}
-
-.border-gold-subtle {
-  border-color: rgba(229, 193, 88, 0.25);
+.bg-steel-gradient {
+  background: linear-gradient(135deg, #f4f4f5 0%, #d4d4d8 50%, #a1a1aa 100%);
 }
 
 /* Custom scrollbar */
@@ -33,12 +29,12 @@
   height: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #070708;
+  background: #09090b;
 }
 ::-webkit-scrollbar-thumb {
-  background: #1e1e24;
+  background: #27272a;
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #C59B27;
+  background: #52525b;
 }

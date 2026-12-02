@@ -9,141 +9,139 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenConsultation }
   const credentials = [
     {
       icon: Truck,
-      title: 'Flota Euro 6 d\'Última Generació',
-      desc: 'Més de 350 unitats tractores i semiremolcs equipats amb motors d\'alta eficiència, reducció d\'emissions NOx i sistemes de frenada assistida per a màxima seguretat viària.',
+      title: 'Cisternes Acer Inoxidable AISI 316L',
+      desc: 'Flota de més de 180 cisternes L4BH, L4BN i calorifugades amb aïllament tèrmic, vàlvules de seguretat i doble compartimentació homologada.',
     },
     {
       icon: ShieldCheck,
-      title: 'Marc Legal LOTT & Conveni CMR',
-      desc: 'Totes les nostres operacions estan avalades pel marc regulador de transport terrestre espanyol i europeu, amb gestió d\'e-CMR i pòlissa de responsabilitat civil de càrrega.',
+      title: 'Compliment Normatiu ADR & SQAS',
+      desc: 'Avaluació de qualitat i seguretat química SQAS, Conseller de Seguretat ADR (DGSA) intern i protocols estrictes per a càrrega i descàrrega segura.',
     },
     {
       icon: Route,
-      title: 'Seguiment Telemàtic per Satèl·lit 24/7',
-      desc: 'Els nostres tràilers transmeten posició GPS, obertura de portes i estat de temperatura en temps real, connectats directament a la nostra central de tràfic a Barcelona.',
+      title: 'Control de Temperatura i Pressió 24/7',
+      desc: 'Telemetria avançada en temps real que monitora la temperatura del producte, la pressió interna de la cuba i el posicionament GPS de la ruta.',
     },
     {
       icon: Award,
-      title: 'Xòfers Professionals amb ADR',
-      desc: 'Equip de conductors amb experiència en llarga distància, descansos reglamentaris respectats i opció de doble tripulació per a enviaments exprés transfronterers.',
+      title: 'Conductors Especialistes ADR Cisternes',
+      desc: 'Xòfers amb formació continuada en manipulació de mercaderies perilloses, equips de protecció individual (EPI) complets i conducció defensiva.',
     },
   ];
 
   return (
-    <section id="quisom" className="py-20 md:py-28 bg-neutral-100/70 border-t border-neutral-200 text-neutral-900 scroll-mt-20">
+    <section id="quisom" className="py-20 md:py-28 bg-zinc-100 border-t border-zinc-200 text-zinc-900 scroll-mt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="max-w-3xl mb-16">
-          <div className="text-xs sm:text-sm font-bold tracking-wide text-[#8A6305] uppercase mb-2 flex items-center gap-2">
-            <span className="w-2 h-2 rounded-full bg-[#D4AF37]" />
-            Identitat & Compromís Operatiu
+          <div className="text-xs sm:text-sm font-bold tracking-wide text-zinc-700 uppercase mb-2">
+            Identitat & Seguretat Química
           </div>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-neutral-950 tracking-tight">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-zinc-950 tracking-tight">
             Qui Som · Astra Nourweey Transports
           </h2>
-          <p className="mt-4 text-base sm:text-lg text-neutral-600 leading-relaxed">
-            A <strong className="text-neutral-950 font-bold">Astra Nourweey Transports</strong> som especialistes en
-            connectar empreses amb els seus clients mitjançant una logística terrestre eficient, puntual i
-            tecnològica. Des de la nostra base operativa a la Zona Franca de Barcelona, coordinem rutes
-            peninsulars i internacionals amb resposta immediata.
+          <p className="mt-4 text-base sm:text-lg text-zinc-600 leading-relaxed">
+            A <strong className="text-zinc-950 font-bold">Astra Nourweey Transports</strong> som referents en el
+            transport per carretera de mercaderies perilloses (ADR) en cisterna. Operem des de la nostra base
+            a la Zona Franca de Barcelona i el hub químic de Tarragona cap a tota Espanya i Europa.
           </p>
         </div>
 
         {/* 2-Column Split */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch mb-16">
-          <div className="lg:col-span-7 bg-white border border-neutral-200/90 rounded-2xl p-6 sm:p-8 flex flex-col justify-between shadow-lg">
-            <div className="space-y-4 text-neutral-600 text-sm sm:text-base leading-relaxed">
-              <h3 className="text-xl font-bold text-neutral-950 tracking-tight">
-                Més de dues dècades mobilitzant càrrega industrial i comercial
+          <div className="lg:col-span-7 bg-white border border-zinc-300 rounded-2xl p-6 sm:p-8 flex flex-col justify-between shadow-lg">
+            <div className="space-y-4 text-zinc-700 text-sm sm:text-base leading-relaxed">
+              <h3 className="text-xl font-bold text-zinc-950 tracking-tight">
+                Rigor tècnic i zero incidents en el transport químic a granel
               </h3>
               <p>
-                Entenem el transport com una baula clau del teu negoci: un retard a la fàbrica o una fallada en el
-                lliurament al client pot aturar una línia de producció sencera. Per això prioritzem el compromís
-                de finestres horàries tancades i la comunicació directa amb la persona que gestiona el teu camió.
+                El transport de líquids i productes químics ADR exigeix una precisió absoluta en cada operació:
+                des de la compatibilitat química de l'acer inoxidable de la cisterna fins a la certificació de rentat
+                interior EFTCO i la gestió documental de residus o matèries primeres.
               </p>
               <p>
-                La nostra base estratègica al Polígon Industrial Zona Franca de Barcelona ens connecta en menys de
-                10 minuts amb els principals eixos viaris (AP-7, A-2, C-32), facilitant sortides diàries cap a
-                Madrid, València, Saragossa, França i el centre d'Europa.
+                La nostra ubicació estratègica entre el Port de Barcelona i el complex petroquímic de Tarragona ens
+                permet respondre amb agilitat a les demandes de càrrega nacional i internacional cap a França,
+                Alemanya, Benelux i Itàlia.
               </p>
             </div>
 
-            <div className="mt-8 pt-6 border-t border-neutral-200 grid grid-cols-3 gap-4 text-center">
+            <div className="mt-8 pt-6 border-t border-zinc-200 grid grid-cols-3 gap-4 text-center">
               <div>
-                <div className="text-2xl sm:text-3xl font-black text-[#8A6305] font-mono tabular-nums">
-                  +350
+                <div className="text-2xl sm:text-3xl font-black text-zinc-950 font-mono tabular-nums">
+                  +180
                 </div>
-                <div className="text-xs text-neutral-500 font-medium mt-1">Tràilers & Camions</div>
+                <div className="text-xs text-zinc-500 font-medium mt-1">Cisternes ADR</div>
               </div>
               <div>
-                <div className="text-2xl sm:text-3xl font-black text-neutral-950 font-mono tabular-nums">
-                  24h-48h
+                <div className="text-2xl sm:text-3xl font-black text-zinc-700 font-mono tabular-nums">
+                  SQAS
                 </div>
-                <div className="text-xs text-neutral-500 font-medium mt-1">Rutes Peninsulars</div>
+                <div className="text-xs text-zinc-500 font-medium mt-1">Avaluació Química</div>
               </div>
               <div>
-                <div className="text-2xl sm:text-3xl font-black text-[#8A6305] font-mono tabular-nums">
-                  CMR
+                <div className="text-2xl sm:text-3xl font-black text-zinc-950 font-mono tabular-nums">
+                  EFTCO
                 </div>
-                <div className="text-xs text-neutral-500 font-medium mt-1">Garantit Europa</div>
+                <div className="text-xs text-zinc-500 font-medium mt-1">Rentat Certificat</div>
               </div>
             </div>
           </div>
 
-          <div className="lg:col-span-5 bg-neutral-950 text-white border border-neutral-800 rounded-2xl p-6 sm:p-8 flex flex-col justify-between shadow-xl">
+          <div className="lg:col-span-5 bg-zinc-950 text-white border border-zinc-800 rounded-2xl p-6 sm:p-8 flex flex-col justify-between shadow-xl">
             <div>
-              <div className="text-xs uppercase font-mono tracking-wider text-[#F5D061] mb-3 font-bold">
-                Estàndards de Qualitat Viària
+              <div className="text-xs uppercase font-mono tracking-wider text-zinc-400 mb-3 font-bold">
+                Certificacions i Protocols ADR
               </div>
               <h4 className="text-lg font-bold text-white mb-4">
-                Seguretat i sostenibilitat en cada quilòmetre
+                Màxima seguretat en cada càrrega i descàrrega
               </h4>
-              <ul className="space-y-3.5 text-sm text-neutral-300">
+              <ul className="space-y-3.5 text-sm text-zinc-300">
                 <li className="flex items-center gap-3">
-                  <CheckCircle2 className="w-4 h-4 text-[#E5C158] shrink-0" />
-                  <span>Flota pròpia equipada amb motors Euro 6d de baixes emissions</span>
+                  <CheckCircle2 className="w-4 h-4 text-zinc-200 shrink-0" />
+                  <span>Tractores Euro 6d equipades amb tallacorrents ADR EX/II i FL</span>
                 </li>
                 <li className="flex items-center gap-3">
-                  <CheckCircle2 className="w-4 h-4 text-[#E5C158] shrink-0" />
-                  <span>Control de descansos de xòfers mitjançant tacògraf digital homologat</span>
+                  <CheckCircle2 className="w-4 h-4 text-zinc-200 shrink-0" />
+                  <span>Inspeccions periòdiques de pressió i estanquitat de cisternes al dia</span>
                 </li>
                 <li className="flex items-center gap-3">
-                  <CheckCircle2 className="w-4 h-4 text-[#E5C158] shrink-0" />
-                  <span>Plataformes elevadores Dhollandia de 2.000 kg per a descàrrega autònoma</span>
+                  <CheckCircle2 className="w-4 h-4 text-zinc-200 shrink-0" />
+                  <span>Assessorament directe del nostre Conseller de Seguretat ADR (DGSA)</span>
                 </li>
                 <li className="flex items-center gap-3">
-                  <CheckCircle2 className="w-4 h-4 text-[#E5C158] shrink-0" />
-                  <span>Certificacions de qualitat en transport terrestre ISO 9001 i ISO 14001</span>
+                  <CheckCircle2 className="w-4 h-4 text-zinc-200 shrink-0" />
+                  <span>Certificats ISO 9001, ISO 14001 i compliment SQAS per a logística química</span>
                 </li>
               </ul>
             </div>
 
-            <div className="mt-8 pt-6 border-t border-neutral-800">
+            <div className="mt-8 pt-6 border-t border-zinc-800">
               <button
                 type="button"
                 onClick={onOpenConsultation}
-                className="w-full py-3 px-4 text-xs sm:text-sm font-bold text-black bg-gradient-to-r from-[#FFF4B8] via-[#E5C158] to-[#D4AF37] hover:brightness-110 active:scale-[0.99] rounded-lg transition-all cursor-pointer text-center shadow-lg"
+                className="w-full py-3 px-4 text-xs sm:text-sm font-bold text-zinc-950 bg-gradient-to-r from-white via-zinc-100 to-zinc-300 hover:brightness-95 active:scale-[0.99] rounded-lg transition-all cursor-pointer text-center shadow-lg"
               >
-                Consultar amb el Cap de Tràfic
+                Consultar amb el Conseller ADR
               </button>
             </div>
           </div>
         </div>
 
-        {/* 4 Pillar Cards on Clean White */}
+        {/* 4 Pillar Cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {credentials.map((cred, idx) => {
             const Icon = cred.icon;
             return (
               <div
                 key={idx}
-                className="bg-white border border-neutral-200/90 rounded-xl p-6 hover:border-[#D4AF37] transition-all shadow-md group"
+                className="bg-white border border-zinc-300 rounded-xl p-6 hover:border-zinc-950 transition-all shadow-md group"
               >
-                <div className="w-10 h-10 rounded-lg bg-amber-100 text-[#8A6305] flex items-center justify-center mb-4 border border-amber-200">
+                <div className="w-10 h-10 rounded-lg bg-zinc-900 text-white flex items-center justify-center mb-4 border border-zinc-700">
                   <Icon className="w-5 h-5" />
                 </div>
-                <h4 className="text-base font-bold text-neutral-950 mb-2">{cred.title}</h4>
-                <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">{cred.desc}</p>
+                <h4 className="text-base font-bold text-zinc-950 mb-2">{cred.title}</h4>
+                <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed">{cred.desc}</p>
               </div>
             );
           })}

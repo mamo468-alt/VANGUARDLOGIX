@@ -1,6 +1,6 @@
 {
-  "name": "ASTRA NOURWEEY TRANSPORTS | Road Freight & Logistics",
-  "description": "Especialistes en transport per carretera nacional i internacional a Espanya i Europa.",
+  "name": "ASTRA NOURWEEY TRANSPORTS | Cisternes ADR Nacional i Internacional",
+  "description": "Especialistes en transport de mercaderies perilloses ADR en cisterna per carretera nacional i internacional.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
